@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Travel Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1> Travel Planner</h1>
+
+<div class="container">
+
+  <section>
+    <h3>Select Destinations</h3>
+    <label><input type="checkbox" class="destination" value="500"> Cox's Bazar ($500)</label>
+    <label><input type="checkbox" class="destination" value="400"> Sylhet ($400)</label>
+    <label><input type="checkbox" class="destination" value="600"> Bandarban ($600)</label>
+  </section>
+
+  <section>
+    <h3>Select Dates</h3>
+    Start Date: <input type="date" id="startDate"><br><br>
+    End Date: <input type="date" id="endDate">
+  </section>
+
+  <section>
+    <h3>Select Activities</h3>
+    <label><input type="checkbox" class="activity" value="100"> Hiking ($100)</label>
+    <label><input type="checkbox" class="activity" value="150"> Boat Ride ($150)</label>
+    <label><input type="checkbox" class="activity" value="200"> City Tour ($200)</label>
+  </section>
+
+  <section>
+    <h3>Total Budget</h3>
+    <p class="budget">$<span id="total">0</span></p>
+  </section>
+
+  <button id="confirmBtn">Confirm Plan</button>
+  <button id="resetBtn">Reset</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
